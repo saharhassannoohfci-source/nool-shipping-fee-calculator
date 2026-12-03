@@ -28,3 +28,5 @@ actually type, the model shown in Copilot, outcome and resulting commit below.
 | Complete after actual use | | | | |
 
 Follow-up: the user requested publishing to GitHub. Tests were executed outside the failing sandbox: all five passed on Python 3.15.2. The seeded dataset was generated and its explicit edge rows inspected.
+
+Codex review follow-up: actual user prompt was 'no problem add of codeex', with CRITIQUE.md selected. Mode: Codex agent; exact model identifier unavailable. Outcome: replaced the worksheet with an attributed assisted review, reran five passing tests, and reproduced three CSV-validation gaps. No code fixes were made or claimed.
